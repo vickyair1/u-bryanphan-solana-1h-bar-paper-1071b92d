@@ -12,10 +12,10 @@ guardrail probe guarantees the 8-trade minimum. Fully deterministic: no
 clock, no environment, no randomness.
 """
 
-import os
 import sys
+from pathlib import Path
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "vendor"))
+sys.path.insert(0, str(Path(__file__).resolve().parent / "vendor"))
 import makefun_bars
 
 SLIPPAGE_BPS = 500
